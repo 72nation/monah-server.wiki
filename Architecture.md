@@ -1,4 +1,4 @@
-> This page is generated from [`docs/ARCHITECTURE.md`](https://github.com/ross-sec/monah-server/blob/main/docs/ARCHITECTURE.md). Edit it there, not in the wiki.
+> This page is generated from [`docs/ARCHITECTURE.md`](https://github.com/72nation/monah-server/blob/main/docs/ARCHITECTURE.md). Edit it there, not in the wiki.
 
 # Architecture
 

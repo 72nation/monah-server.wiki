@@ -1,6 +1,6 @@
 **[Monah Server](Home)**
 
-- [Download](https://github.com/ross-sec/monah-server/releases/latest)
+- [Download](https://github.com/72nation/monah-server/releases/latest)
 - [User guide](User-Guide)
 - [App pages](App-Pages)
 - [API reference](API)
@@ -14,4 +14,4 @@
 - [For coding agents](Coding-Agents)
 - [Changelog](Changelog)
 
-[Source code](https://github.com/ross-sec/monah-server) · [Issues](https://github.com/ross-sec/monah-server/issues)
+[Source code](https://github.com/72nation/monah-server) · [Issues](https://github.com/72nation/monah-server/issues)

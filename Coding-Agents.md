@@ -1,9 +1,9 @@
-> This page is generated from [`AGENTS.md`](https://github.com/ross-sec/monah-server/blob/main/AGENTS.md). Edit it there, not in the wiki.
+> This page is generated from [`AGENTS.md`](https://github.com/72nation/monah-server/blob/main/AGENTS.md). Edit it there, not in the wiki.
 
 # AGENTS.md: Monah Server
 
 Instructions for coding agents (Claude Code, Codex, opencode, pi, Cursor, …) working on this repository.
-Read this file in full before changing code. Human-facing docs are in [README.md](Home) and [docs/](https://github.com/ross-sec/monah-server/tree/main/docs).
+Read this file in full before changing code. Human-facing docs are in [README.md](Home) and [docs/](https://github.com/72nation/monah-server/tree/main/docs).
 
 ## What this is
 
@@ -86,6 +86,8 @@ powershell -File tools\downloads.ps1     # release download counts from GitHub
    - `docs/API.md` (gateway);
    - `docs/PAGES.md` and `docs/USER-GUIDE.md` (UI);
    - `docs/CHANGELOG.md`;
+   - never edit the `<!-- release:start -->` blocks in README.md and docs/USER-GUIDE.md: `tools/version.py` writes them
+     (`python tools/version.py check` fails when they don't show the csproj version);
    - then run `python tools/gen-docs.py`.
 8. **Git:** commit only when asked. Never commit `bin/`, `obj/` or anything from `%USERPROFILE%\MonahServer`.
 
@@ -133,7 +135,7 @@ powershell -File tools\downloads.ps1     # release download counts from GitHub
   `test-release.yml` (silent install with dependency downloads, gateway check and uninstall on Windows Server 2022 and
   2025), and only then commits `chore(release): vX.Y.Z`, tags it and publishes the GitHub release with
   `MonahServer-X.Y.Z-Setup.exe` and its `.sha256`. Installed apps update from it (`updates.appRepo`, default
-  `ross-sec/monah-server`); the updater refuses a setup whose hash does not match.
+  `72nation/monah-server`); the updater refuses a setup whose hash does not match.
 - After a release the workflow has pushed a commit to `main`: `git pull` before your next commit.
 - Other workflows: `ci.yml` (branches and pull requests), `wiki.yml` (docs → GitHub wiki through
   `tools/wiki-sync.py`; edit `docs/`, never the wiki), `download-stats.yml` (daily download counts on the `stats`

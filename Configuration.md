@@ -1,4 +1,4 @@
-> This page is generated from [`docs/CONFIG.md`](https://github.com/ross-sec/monah-server/blob/main/docs/CONFIG.md). Edit it there, not in the wiki.
+> This page is generated from [`docs/CONFIG.md`](https://github.com/72nation/monah-server/blob/main/docs/CONFIG.md). Edit it there, not in the wiki.
 
 # Configuration reference (config\monah.json)
 
@@ -163,7 +163,7 @@ Type `int`.
 | `checkIntervalHours` | `int` | `12` | Hours between update checks. |
 | `channel` | `string` | `"stable"` | "stable" (releases) or "beta" (pre-releases too) for app updates. |
 | `autoInstallApp` | `bool` | `true` | Install app updates automatically when no request is running (the app restarts by itself). |
-| `appRepo` | `string` | `"ross-sec/monah-server"` | GitHub repository (owner/name) that publishes Monah Server releases. |
+| `appRepo` | `string` | `"72nation/monah-server"` | GitHub repository (owner/name) that publishes Monah Server releases. |
 | `autoUpdateLlama` | `bool` | `true` | Update llama.cpp automatically to the newest build (backup kept; rolled back if the new build does not start). |
 | `llamaVariant` | `string` | `"auto"` | llama.cpp build to download: auto (by GPU and driver), cuda-13.5, cuda-12.4, vulkan or cpu. |
 | `autoUpdateFfmpeg` | `bool` | `true` | Update the ffmpeg copy that Monah Server installed (ffmpeg elsewhere is never changed). |

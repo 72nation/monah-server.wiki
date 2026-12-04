@@ -1,4 +1,4 @@
-> This page is generated from [`docs/PAGES.md`](https://github.com/ross-sec/monah-server/blob/main/docs/PAGES.md). Edit it there, not in the wiki.
+> This page is generated from [`docs/PAGES.md`](https://github.com/72nation/monah-server/blob/main/docs/PAGES.md). Edit it there, not in the wiki.
 
 # Monah Server page reference
 

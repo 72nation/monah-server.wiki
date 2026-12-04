@@ -1,4 +1,4 @@
-> This page is generated from [`docs/USER-GUIDE.md`](https://github.com/ross-sec/monah-server/blob/main/docs/USER-GUIDE.md). Edit it there, not in the wiki.
+> This page is generated from [`docs/USER-GUIDE.md`](https://github.com/72nation/monah-server/blob/main/docs/USER-GUIDE.md). Edit it there, not in the wiki.
 
 # Monah Server user guide
 
@@ -444,6 +444,10 @@ runtime with their installed and newest versions.
 - **Skip this version** hides an update until a newer one comes out.
 
 ## 15. Installing on another PC
+
+<!-- release:start -->
+**Latest release: [v1.0.0](https://github.com/72nation/monah-server/releases/tag/v1.0.0)** (2026-12-04) · [MonahServer-1.0.0-Setup.exe](https://github.com/72nation/monah-server/releases/download/v1.0.0/MonahServer-1.0.0-Setup.exe) · `winget install 72Nation.MonahServer` · [changelog](https://github.com/72nation/monah-server/blob/main/docs/CHANGELOG.md)
+<!-- release:end -->
 
 Run `MonahServer-<version>-Setup.exe`. Setup:
 

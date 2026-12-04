@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/ross-sec/monah-server/raw/main/src/MonahServer/Assets/monah-256.png" width="96" alt="Monah Server icon">
+<img src="https://github.com/72nation/monah-server/raw/main/src/MonahServer/Assets/monah-256.png" width="96" alt="Monah Server icon">
 
 # Monah Server
 
@@ -9,18 +9,22 @@
 Run GGUF models on your own GPUs behind an OpenAI-compatible API with keys, quotas and usage analytics.
 Add local speech, images and 3D, and connect your coding agents in one click. Every option is configurable.
 
-[![Latest release](https://img.shields.io/github/v/release/ross-sec/monah-server?label=download&color=7c5cff)](https://github.com/ross-sec/monah-server/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ross-sec/monah-server/total?color=22c55e)](https://github.com/ross-sec/monah-server/releases)
-[![Release](https://github.com/ross-sec/monah-server/actions/workflows/release.yml/badge.svg)](https://github.com/ross-sec/monah-server/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/72nation/monah-server?label=download&color=7c5cff)](https://github.com/72nation/monah-server/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/72nation/monah-server/total?color=22c55e)](https://github.com/72nation/monah-server/releases)
+[![Release](https://github.com/72nation/monah-server/actions/workflows/release.yml/badge.svg)](https://github.com/72nation/monah-server/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078d4)
 
-[**Download for Windows**](https://github.com/ross-sec/monah-server/releases/latest) ·
-[Wiki](https://github.com/ross-sec/monah-server/wiki) ·
+[**Download for Windows**](https://github.com/72nation/monah-server/releases/latest) ·
+[Wiki](https://github.com/72nation/monah-server/wiki) ·
 [API](API) ·
 [User guide](User-Guide)
 
-<img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/dashboard.png" alt="Monah Server dashboard: server status, endpoints, live CPU, RAM and GPU gauges and charts" width="900">
+<!-- release:start -->
+**Latest release: [v1.0.0](https://github.com/72nation/monah-server/releases/tag/v1.0.0)** (2026-12-04) · [MonahServer-1.0.0-Setup.exe](https://github.com/72nation/monah-server/releases/download/v1.0.0/MonahServer-1.0.0-Setup.exe) · `winget install 72Nation.MonahServer` · [changelog](https://github.com/72nation/monah-server/blob/main/docs/CHANGELOG.md)
+<!-- release:end -->
+
+<img src="https://github.com/72nation/monah-server/raw/main/docs/images/dashboard.png" alt="Monah Server dashboard: server status, endpoints, live CPU, RAM and GPU gauges and charts" width="900">
 
 </div>
 
@@ -56,15 +60,15 @@ flags. Monah Server turns it into a server you can manage, share and trust:
 
 <table>
 <tr>
-<td><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/resources.png" alt="Resources page: VRAM per GPU and the memory policy"></td>
-<td><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/hugging-face.png" alt="Hugging Face page: search, results and downloads"></td>
+<td><img src="https://github.com/72nation/monah-server/raw/main/docs/images/resources.png" alt="Resources page: VRAM per GPU and the memory policy"></td>
+<td><img src="https://github.com/72nation/monah-server/raw/main/docs/images/hugging-face.png" alt="Hugging Face page: search, results and downloads"></td>
 </tr>
 <tr>
 <td align="center"><b>Resources:</b> VRAM per GPU and the memory policy</td>
 <td align="center"><b>Hugging Face:</b> search and download models</td>
 </tr>
 <tr>
-<td colspan="2"><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/integrations.png" alt="Integrations page: ComfyUI and local speech"></td>
+<td colspan="2"><img src="https://github.com/72nation/monah-server/raw/main/docs/images/integrations.png" alt="Integrations page: ComfyUI and local speech"></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><b>Integrations:</b> ComfyUI images and 3D, and local speech behind the same keys</td>
@@ -73,7 +77,7 @@ flags. Monah Server turns it into a server you can manage, share and trust:
 
 ## Get started
 
-1. **Download** [the latest `MonahServer-<version>-Setup.exe`](https://github.com/ross-sec/monah-server/releases/latest)
+1. **Download** [the latest `MonahServer-<version>-Setup.exe`](https://github.com/72nation/monah-server/releases/latest)
    and run it, or use `winget install 72Nation.MonahServer`. You need Windows 10 (19041+) or 11, x64. An NVIDIA GPU with a recent driver gets CUDA; AMD and Intel
    GPUs get Vulkan; anything else runs on the CPU.
 2. **Add a model:** **Hugging Face** → search (for example `qwen gguf`) → pick a quant → **Download**.
@@ -97,7 +101,7 @@ and `/v1/3d/generations`. See the [API reference](API).
 
 ## Documentation
 
-All docs are also in the [wiki](https://github.com/ross-sec/monah-server/wiki).
+All docs are also in the [wiki](https://github.com/72nation/monah-server/wiki).
 
 | Document | For |
 |---|---|
@@ -119,7 +123,7 @@ All docs are also in the [wiki](https://github.com/ross-sec/monah-server/wiki).
 You need Windows 10/11 x64 and the .NET 10 SDK. Python 3 and Inno Setup 6 are needed only for the installer.
 
 ```powershell
-git clone https://github.com/ross-sec/monah-server.git
+git clone https://github.com/72nation/monah-server.git
 cd monah-server
 powershell -File tools\setup-dev.ps1   # git hooks: Conventional Commits and a version check
 powershell -File tools\deploy.ps1      # build, install to %USERPROFILE%\MonahServer\app and start
@@ -138,7 +142,7 @@ Versions are `MAJOR.FEATURES.FIXES`. They are decided automatically from
 | `feat!:` or a `BREAKING CHANGE:` footer | `feat!: new config format` | 1.4.2 → **2.0.0** |
 | `docs:` `chore:` `ci:` `refactor:` `test:` … | `docs: API examples` | no release |
 
-The [Release workflow](https://github.com/ross-sec/monah-server/blob/main/.github/workflows/release.yml) then builds the installer, tests it on clean Windows Server 2022
+The [Release workflow](https://github.com/72nation/monah-server/blob/main/.github/workflows/release.yml) then builds the installer, tests it on clean Windows Server 2022
 and 2025 machines (silent install, dependency downloads, gateway check, uninstall), and only then tags the version and
 publishes the release. Installed apps update themselves from it.
 
@@ -150,10 +154,10 @@ layouts, every option configurable) and use Conventional Commit messages.
 ## Credits and license
 
 Monah Server is developed by **Andre Ross** at **[72Nation LLC](https://72nation.com)**.
-[GitHub](https://github.com/ross-sec) · [Hugging Face](https://huggingface.co/ross-dev) ·
+[GitHub](https://github.com/72nation) · [Andre Ross](https://github.com/ross-sec) · [Hugging Face](https://huggingface.co/ross-dev) ·
 Support: [ross@72nation.com](mailto:ross@72nation.com)
 
-Released under the [MIT License](https://github.com/ross-sec/monah-server/blob/main/LICENSE). It builds on [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT),
+Released under the [MIT License](https://github.com/72nation/monah-server/blob/main/LICENSE). It builds on [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT),
 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0), ONNX Runtime, the Windows App SDK and .NET (MIT).
 ComfyUI and FFmpeg are separate programs under their own licenses. Models keep their own licenses.
 
