@@ -7,6 +7,7 @@
 - [Configuration](Configuration)
 - [Security](Security)
 - [Troubleshooting](Troubleshooting)
+- [Privacy policy](Privacy-Policy)
 - [Architecture](Architecture)
 - [Development](Development)
 - [Code reference](Code-Reference)

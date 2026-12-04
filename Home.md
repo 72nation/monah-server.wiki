@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/MonahServer/Assets/monah-256.png" width="96" alt="Monah Server icon">
+<img src="https://github.com/ross-sec/monah-server/raw/main/src/MonahServer/Assets/monah-256.png" width="96" alt="Monah Server icon">
 
 # Monah Server
 
@@ -20,7 +20,7 @@ Add local speech, images and 3D, and connect your coding agents in one click. Ev
 [API](API) ·
 [User guide](User-Guide)
 
-<img src="docs/images/dashboard.png" alt="Monah Server dashboard: server status, endpoints, live CPU, RAM and GPU gauges and charts" width="900">
+<img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/dashboard.png" alt="Monah Server dashboard: server status, endpoints, live CPU, RAM and GPU gauges and charts" width="900">
 
 </div>
 
@@ -56,15 +56,15 @@ flags. Monah Server turns it into a server you can manage, share and trust:
 
 <table>
 <tr>
-<td><img src="docs/images/resources.png" alt="Resources page: VRAM per GPU and the memory policy"></td>
-<td><img src="docs/images/hugging-face.png" alt="Hugging Face page: search, results and downloads"></td>
+<td><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/resources.png" alt="Resources page: VRAM per GPU and the memory policy"></td>
+<td><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/hugging-face.png" alt="Hugging Face page: search, results and downloads"></td>
 </tr>
 <tr>
 <td align="center"><b>Resources:</b> VRAM per GPU and the memory policy</td>
 <td align="center"><b>Hugging Face:</b> search and download models</td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/images/integrations.png" alt="Integrations page: ComfyUI and local speech"></td>
+<td colspan="2"><img src="https://github.com/ross-sec/monah-server/raw/main/docs/images/integrations.png" alt="Integrations page: ComfyUI and local speech"></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><b>Integrations:</b> ComfyUI images and 3D, and local speech behind the same keys</td>
@@ -74,7 +74,7 @@ flags. Monah Server turns it into a server you can manage, share and trust:
 ## Get started
 
 1. **Download** [the latest `MonahServer-<version>-Setup.exe`](https://github.com/ross-sec/monah-server/releases/latest)
-   and run it. You need Windows 10 (19041+) or 11, x64. An NVIDIA GPU with a recent driver gets CUDA; AMD and Intel
+   and run it, or use `winget install 72Nation.MonahServer`. You need Windows 10 (19041+) or 11, x64. An NVIDIA GPU with a recent driver gets CUDA; AMD and Intel
    GPUs get Vulkan; anything else runs on the CPU.
 2. **Add a model:** **Hugging Face** → search (for example `qwen gguf`) → pick a quant → **Download**.
 3. **Create a key:** **API Users** → **New user**. The key is shown once.
@@ -107,6 +107,7 @@ All docs are also in the [wiki](https://github.com/ross-sec/monah-server/wiki).
 | [Configuration](Configuration) | Every setting in `config\monah.json` (generated). |
 | [Security](Security) | Keys, secrets, network exposure and a checklist before going online. |
 | [Troubleshooting](Troubleshooting) | Known problems and fixes. |
+| [Privacy policy](Privacy-Policy) | What stays on your PC and when the app goes online (no telemetry). |
 | [Architecture](Architecture) | How the parts fit together: startup, threads and data files. |
 | [Development](Development) | Build, deploy, test, localize and release. |
 | [Code reference](Code-Reference) | Every file, type and member (generated). |
@@ -167,6 +168,7 @@ ComfyUI and FFmpeg are separate programs under their own licenses. Models keep t
 - [Configuration](Configuration)
 - [Security](Security)
 - [Troubleshooting](Troubleshooting)
+- [Privacy policy](Privacy-Policy)
 - [Architecture](Architecture)
 - [Development](Development)
 - [Code reference](Code-Reference)
